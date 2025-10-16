@@ -1,0 +1,54 @@
+body { 
+    display: flex;
+     justify-content: center;
+    align-items: center;
+    background-color: #EBEBEB;
+    height: 100vh;
+}
+main {
+   display: flex;
+    background-color: #FFFFFF;
+    width: max-content;
+    border: 2px solid #404040;
+    border-radius: 12px;
+    padding: 25px 35px;
+    font-family: "inter";
+    position: absolute;
+    left: 500px;
+}
+.pp {
+    width: 150px;
+    height: 150px;
+    border-radius: 9999px;
+    object-fit: cover;
+    border: 5px solid #404040;
+}
+.online {
+     width: 42px;
+    height: 42px;
+    position: absolute;
+    top: 130px;
+    left: 150px;
+}
+.crx {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    left: 440px;
+    bottom: 195px;
+}
+.both {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.p1 {
+    color: #838383;
+}
+.cercle {
+        width: 62px;
+        height: 62px;
+        position: absolute;
+        left: 422px;
+        bottom: 177px;
+}
